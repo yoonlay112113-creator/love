@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #ffeef2;
+    overflow: hidden;
+}
+.card{
+    background: #ffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    width: 350px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.character_img img{
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.question_text, .success_title{
+    color: #d63384;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.btn_container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    height: 50px;
+}
+
+button{
+    padding: 10px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: transform 0.1s ease;
+}
+
+#yes-btn{
+    background-color: #ff477e;
+    color: white;
+}
+
+#yes-btn:active{
+    transform: scale(0.95);
+}
+
+#no-btn{
+    background-color: #e9ecef;
+    color: #6c757d;
+    position: absolute;
+    left: 175px;
+    transition: left 0.1s ease, top 0.1s ease;
+}
+
+.hidden{
+    display: none;
+}
